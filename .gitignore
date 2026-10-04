@@ -1,0 +1,66 @@
+# Local executables and build directories
+/mdview
+/mdview-*
+/build/
+/coverage/
+
+# Compiler, linker, and debugger output (POSIX and Windows)
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.dSYM/
+compile_commands.json
+
+# Coverage, profiling, and analysis output
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+*.plist
+*.sarif
+*.log
+
+# Core dumps and libFuzzer reproducers may contain input data
+/core
+/core.*
+/crash-*
+/leak-*
+/timeout-*
+/oom-*
+/slow-unit-*
+
+# Python development helpers
+__pycache__/
+*.py[cod]
+/.venv/
+/venv/
+
+# Local credentials and environment-specific agent state
+/.aws/
+/.codex/
+/.agents/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and desktop leftovers (keep shared .clang-* configuration)
+*.swp
+*.swo
+*~
+/.idea/
+.DS_Store
+Thumbs.db
